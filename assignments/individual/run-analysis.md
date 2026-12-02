@@ -1,6 +1,6 @@
 # Individual Assignment: Harness Run Analysis
 
-**Due:** Wednesday, February 3, 2027 · **Weight:** 6%
+**Weight:** 6%
 
 ## Purpose
 

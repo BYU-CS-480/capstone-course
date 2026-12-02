@@ -1,7 +1,6 @@
 # Team Assignment: Final Capstone Demo
 
-**Final materials due:** Monday, April 12, 2027 · **Materials weight:** 5%  
-**Live event:** Tuesday, April 13, 2027 · **Demo weight:** 10%
+**Materials weight:** 5% · **Live demo weight:** 10%
 
 ## Purpose
 
@@ -9,7 +8,7 @@ Show that the team built a useful Level 3 harness and used it to build a coheren
 
 ## Final materials
 
-Submit by April 12:
+Submit all final materials by the deadline listed on the course schedule:
 
 - A short video (target 4–6 minutes) that introduces the project, explains the harness at a useful level, and shows a representative harness run and project result.
 - A final report (about 2–4 pages) covering the project goal, harness architecture, required capabilities, team-selected feature, and known limitations.

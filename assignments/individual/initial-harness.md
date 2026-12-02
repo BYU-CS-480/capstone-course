@@ -1,12 +1,12 @@
 # Individual Assignment: Initial Level 3 Harness
 
-**Due:** Wednesday, January 27, 2027 · **Weight:** 12%
+**Weight:** 12%
 
 ## Purpose
 
 Build a small, working story execution system individually. Use it to implement a status command in the harness itself. This gives every student direct experience with the architecture before joining a team.
 
-Follow *Agentic Programming*, Chapter 17 and the Appendix through the status-command story in the “Harness Builds Itself” section. This assignment is a bounded first version; it is not expected to include all final team requirements such as GitHub integration, an Inspector, restartability, or parallel worktrees.
+Follow *[Agentic Programming](https://agenticprogrammingbook.com/)*, Chapter 17 and the Appendix through the status-command story in the “Harness Builds Itself” section. This assignment is a bounded first version; it is not expected to include all final team requirements such as GitHub integration, an Inspector, restartability, or parallel worktrees.
 
 ## Required behavior
 

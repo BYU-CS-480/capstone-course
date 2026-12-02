@@ -1,6 +1,6 @@
 # Individual Assignment: Contribution Record and Reflection
 
-**Due:** Monday, April 12, 2027 · **Weight:** 10%
+**Weight:** 10%
 
 ## Purpose
 

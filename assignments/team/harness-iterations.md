@@ -16,7 +16,7 @@ The harness is a tool for building and verifying the team's demo project. Each m
 
 ## Harness Iteration 1: GitHub-backed story execution
 
-**Due:** Friday, February 12 · **Weight:** 10%
+**Weight:** 10%
 
 ### Build
 
@@ -55,7 +55,7 @@ Turn the team's individual prototypes into one shared harness that can take a Gi
 
 ## Harness Iteration 2: Restartability and Inspector
 
-**Due:** Wednesday, March 10 · **Weight:** 10%
+**Weight:** 10%
 
 ### Build
 
@@ -93,7 +93,7 @@ Make runs restartable and add the Inspector-to-issue feedback loop. The Inspecto
 
 ## Harness Iteration 3: Hardening and team-selected improvement
 
-**Due:** Wednesday, March 31 · **Weight:** 6%
+**Weight:** 6%
 
 ### Build
 

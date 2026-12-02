@@ -6,7 +6,7 @@ The team uses its harness to build a demo project of its choosing. The project s
 
 ## Iteration 1: Thin working slice
 
-**Due:** Friday, February 12 · **Weight:** 7%
+**Weight:** 7%
 
 Deliver the smallest end-to-end slice that proves the project can work. It should include:
 
@@ -22,7 +22,7 @@ Deliver the smallest end-to-end slice that proves the project can work. It shoul
 
 ## Iteration 2: Core user value
 
-**Due:** Wednesday, March 10 · **Weight:** 7%
+**Weight:** 7%
 
 Deliver the core workflow that makes the project useful to its intended user. Include:
 
@@ -38,9 +38,9 @@ Deliver the core workflow that makes the project useful to its intended user. In
 
 ## Iteration 3: Completion and release candidate
 
-**Due:** Wednesday, March 31 · **Weight:** 5%
+**Weight:** 5%
 
-Complete a coherent release candidate for the April 13 celebration. Prioritize reliability, a clean user journey, and a credible demo over additional breadth. Include:
+Complete a coherent release candidate for the final celebration. Prioritize reliability, a clean user journey, and a credible demo over additional breadth. Include:
 
 - The promised three-iteration demo scope or an explicitly documented, justified adjustment.
 - A complete end-to-end user journey suitable for the final event.

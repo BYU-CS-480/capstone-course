@@ -1,10 +1,10 @@
 # CS 480/481 Syllabus — Software Engineering Capstone
 
-**Winter Semester 2027 · 6 credits · Draft for instructor review**
+**6 credits · Draft for instructor review**
 
 ## Course description
 
-CS 480 and CS 481 are taught together as one six-credit capstone course. Students work in teams of three or four to design and build a Level 3 agentic harness, following the principles in *Agentic Programming*. Each team uses its harness to build a demo project selected by the team. Students demonstrate both the harness and the project at the capstone celebration on April 13.
+CS 480 and CS 481 are taught together as one six-credit capstone course. Students work in teams of three or four to design and build a Level 3 agentic harness, following the principles in *[Agentic Programming](https://agenticprogrammingbook.com/)*. Each team uses its harness to build a demo project selected by the team. Students demonstrate both the harness and the project at the capstone celebration near the end of the semester.
 
 The course combines individual work, which establishes each student's understanding of harness construction, with team work, where students integrate and harden a shared harness and use it on a real project.
 
@@ -18,21 +18,20 @@ By the end of the course, students should be able to:
 4. Isolate story work using branches and Git worktrees, and safely resume interrupted runs.
 5. Design an Inspector that turns findings into actionable issue briefs without making code changes on its own.
 6. Use a team-built harness to deliver and explain a useful demo project.
-7. Evaluate harness and project quality using evidence, tests, and human judgment.
+7. Collaborate effectively on a team by planning work, coordinating contributions, integrating changes, and communicating decisions.
+8. Evaluate harness and project quality using evidence, tests, and human judgment.
 
 ## Course content and preparation
 
-The primary reading is *Agentic Programming*. The schedule identifies assigned chapters. Chapter 7 is not assigned; students are expected to have experience beyond basic “vibe coding.” Reading preparation is a small part of the course grade and supports discussion and applied work.
+The primary reading is *[Agentic Programming](https://agenticprogrammingbook.com/)*. The schedule identifies assigned chapters. Chapter 7 is not assigned; students are expected to have experience beyond basic “vibe coding.” Reading preparation is a small part of the course grade and supports discussion and applied work.
 
-The course website and assignment specifications are maintained in this GitHub repository. Canvas may be used for grade reporting and course announcements.
+The course website and assignment specifications are maintained in this GitHub repository. Canvas will be used only for grade reporting, assignment submission, and course announcements.
 
-## Course format and calendar
+## Course format
 
-The semester runs **January 6 through April 14, 2027**. The course begins with six closely spaced class meetings, followed by a small number of milestone-centered meetings and substantial team work time. The final capstone celebration and demo day is **Tuesday, April 13**. There is no class meeting on April 14.
+The course begins with six closely spaced class meetings, followed by a small number of milestone-centered meetings and substantial team work time. See the [course schedule](../schedule/course-schedule.md) for meeting and event information.
 
 No in-class project demos are planned. Teams demonstrate progress through repository artifacts, run evidence, and milestone submissions. The final celebration is the course's live demo event.
-
-No class is planned on **January 18**, **February 15**, or **March 19** (spring break). The detailed schedule is a draft and should be checked for room and meeting-time details before publication.
 
 ## Team and individual work
 

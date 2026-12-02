@@ -1,6 +1,6 @@
 # CS 480/481 Schedule — Winter 2027
 
-**Draft schedule.** The semester runs January 6 through April 14, 2027. Regular class days are Monday, Wednesday, and Friday. Every regular class day appears below. On dates marked “No Class,” students work asynchronously; office hours during the class period are listed where planned. No in-class project demos are planned. Teams submit working artifacts and run evidence at checkpoints.
+The semester runs January 6 through April 14, 2027. Regular class days are Monday, Wednesday, and Friday. Every regular class day appears below. On dates marked “No Class,” students work asynchronously; office hours during the class period are noted on applicable dates. No in-class project demos are planned. Teams submit working artifacts and run evidence at checkpoints.
 
 ## Class days, readings, and deadlines
 

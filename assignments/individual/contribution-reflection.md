@@ -17,7 +17,7 @@ Submit a concise reflection (about 2–3 pages) that includes:
 - One thing you would redesign if the team had another iteration.
 - A candid estimate of how the team's responsibilities were distributed, including your own.
 
-The instructors may compare reflections with team artifacts and peer feedback when determining an individual score.
+Individual contributions are evaluated using the reflection, repository history, and related project artifacts.
 
 ## Rubric (10%)
 

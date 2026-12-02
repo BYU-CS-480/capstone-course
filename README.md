@@ -8,7 +8,7 @@ CS 480 and CS 481 are taught together as one capstone experience. Teams design a
 
 ## Course information
 
-- [Syllabus](syllabus/syllabus.md) — course description, outcomes, expectations, and draft grading scheme
+- [Syllabus](syllabus/syllabus.md) — course description, outcomes, expectations, and grading scheme
 - [Instructor information](teachers/teachers.md) — the teaching team
 
 ## Schedule and preparation

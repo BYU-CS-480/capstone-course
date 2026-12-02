@@ -14,7 +14,7 @@ For each of the seven reading blocks below, submit a brief preparation note befo
 2. One question, uncertainty, or point you want to discuss.
 3. One connection to the individual or team harness work.
 
-The preparation notes may be submitted through the course system designated by the instructors. Use your own words and identify the chapter or section that informed each point.
+Submit preparation notes on Canvas. Use your own words and identify the chapter or section that informed each point.
 
 | Reading block | Chapters |
 |---|---|
@@ -26,7 +26,7 @@ The preparation notes may be submitted through the course system designated by t
 | 6 | 17 |
 | 7 | 18–19 |
 
-Submit each note before the corresponding class meeting, as listed on the course schedule. The instructors may adjust the submission format. No note is assigned for chapter 7.
+Submit each note before the corresponding class meeting, as listed on the course schedule. No note is assigned for chapter 7.
 
 ## Rubric (5%)
 
@@ -38,4 +38,4 @@ Each reading block is worth 1%. The two lowest of the seven block scores are dro
 | Raises a useful question or identifies a meaningful uncertainty | 0.3% |
 | Connects the reading to harness or project work | 0.3% |
 
-Each note is evaluated for thoughtful completion, not for agreeing with a particular interpretation. Late or missed note handling should be specified in the final course policies.
+Each note is evaluated for thoughtful completion, not for agreeing with a particular interpretation.

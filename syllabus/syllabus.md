@@ -1,6 +1,6 @@
 # CS 480/481 Syllabus — Software Engineering Capstone
 
-**6 credits · Draft for instructor review**
+**6 credits**
 
 ## Course description
 
@@ -52,7 +52,7 @@ The scratch adjudicator and appeal workflow is optional. See the [optional featu
 
 ## Grading
 
-The following is a draft grading model. Percentages are course-grade points; team assignment scores are shared unless an assignment specifies an individual adjustment.
+Percentages are course-grade points. Team assignment scores are shared unless an assignment specifies an individual adjustment.
 
 | Category / assignment | Weight |
 |---|---:|
@@ -72,8 +72,4 @@ The following is a draft grading model. Percentages are course-grade points; tea
 | Capstone celebration demo | 10% |
 | **Total** | **100%** |
 
-Detailed rubrics are in the [assignment specifications](../assignments/assignments.md). The instructors may adjust weights and criteria before the course begins.
-
-## Draft policies to complete
-
-The following policies are intentionally left for the teaching team to finalize: prerequisites, late work, resubmissions, attendance, collaboration and contribution adjustments, academic integrity, AI use on course work, accessibility accommodations, and grade scale. The final syllabus should link to current BYU and Computer Science department policies where applicable.
+Detailed rubrics are in the [assignment specifications](../assignments/assignments.md).

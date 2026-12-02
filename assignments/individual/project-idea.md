@@ -21,11 +21,11 @@ Keep the proposal understandable to classmates outside your specialty. Do not sp
 
 ## Part B — Project preferences
 
-After reviewing the shared project ideas, submit a ranked list of **seven** ideas you would be willing to work on. Rank your own proposal if you remain interested in it. The schedule lists when the idea and preference ranking are due. The instructors form teams using the submitted preferences and overall team balance.
+After reviewing the shared project ideas, submit a ranked list of **seven** ideas you would be willing to work on. Rank your own proposal if you remain interested in it. The instructors use the submitted preferences and overall team balance to form teams.
 
 ## Submission
 
-Submit the idea and ranking using the course submission instructions announced by the instructors. The idea may be revised by the team after formation.
+Submit the idea and preference ranking on Canvas. The team may refine its proposal after formation.
 
 ## Rubric (2% total)
 

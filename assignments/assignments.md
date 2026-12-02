@@ -1,6 +1,6 @@
 # Assignments
 
-This index lists the course work and its draft grade weight. Full requirements and rubrics are linked below.
+This index lists the course work and grade weights. Full requirements and rubrics are linked below.
 
 ## Individual work
 

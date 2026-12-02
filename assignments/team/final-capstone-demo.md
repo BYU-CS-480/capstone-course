@@ -10,7 +10,7 @@ Show that the team built a useful Level 3 harness and used it to build a coheren
 
 Submit all final materials by the deadline listed on the course schedule:
 
-- A short video (target 4–6 minutes) that introduces the project, explains the harness at a useful level, and shows a representative harness run and project result.
+- A 4–6 minute video that introduces the project, explains the harness at a useful level, and shows a representative harness run and project result.
 - A final report (about 2–4 pages) covering the project goal, harness architecture, required capabilities, team-selected feature, and known limitations.
 - Links to the harness repository, project repository, release commit/tag, selected GitHub issues, and representative run evidence.
 - A demo setup checklist, including any account, data, network, or environment dependencies.
@@ -18,7 +18,7 @@ Submit all final materials by the deadline listed on the course schedule:
 
 ## Live capstone celebration demo
 
-Each team should plan a focused presentation (timing and room logistics to be announced) that:
+Each team presents a focused demo that:
 
 1. States the user's problem and shows the project working.
 2. Explains how the harness plans from a GitHub issue, executes an isolated story, verifies it, and reflects run state on the board.

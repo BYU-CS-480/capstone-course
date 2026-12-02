@@ -2,6 +2,8 @@
 
 **Software Engineering Capstone · Winter Semester 2027 · 6 credits**
 
+![BYU Software Engineering Capstone: students, agentic workflow, and campus](images/software-engineering-capstone-cover.png)
+
 CS 480 and CS 481 are taught together as one capstone experience. Teams design and build a Level 3 agentic harness, then use that harness to build a demo project of their choice. The semester ends with a public capstone celebration and demos on **Tuesday, April 13**.
 
 ## Course links

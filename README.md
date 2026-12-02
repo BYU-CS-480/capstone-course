@@ -19,8 +19,17 @@ CS 480 and CS 481 are taught together as one capstone experience. Teams design a
 ## Assignments
 
 - [Assignment index](assignments/assignments.md) — all individual and team work
-- **Individual assignments:** [Project idea](assignments/individual/project-idea.md), [initial harness](assignments/individual/initial-harness.md), [run analysis](assignments/individual/run-analysis.md), [contribution reflection](assignments/individual/contribution-reflection.md)
-- **Team project:** [Three-iteration plan](assignments/team/demo-project-plan.md), [harness iterations](assignments/team/harness-iterations.md), [demo project iterations](assignments/team/demo-project-iterations.md), [optional feature menu](assignments/team/optional-features.md), [final capstone demo](assignments/team/final-capstone-demo.md)
+- **Individual assignments:**
+  - [Project idea](assignments/individual/project-idea.md)
+  - [Initial harness](assignments/individual/initial-harness.md)
+  - [Run analysis](assignments/individual/run-analysis.md)
+  - [Contribution reflection](assignments/individual/contribution-reflection.md)
+- **Team project:**
+  - [Three-iteration plan](assignments/team/demo-project-plan.md)
+  - [Harness iterations](assignments/team/harness-iterations.md)
+  - [Demo project iterations](assignments/team/demo-project-iterations.md)
+  - [Optional feature menu](assignments/team/optional-features.md)
+  - [Final capstone demo](assignments/team/final-capstone-demo.md)
 
 ## The semester in one view
 

@@ -1,4 +1,4 @@
-# CS 480/481 Syllabus — Agentic Programming Capstone
+# CS 480/481 Syllabus — Software Engineering Capstone
 
 **Winter Semester 2027 · 6 credits · Draft for instructor review**
 

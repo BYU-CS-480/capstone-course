@@ -4,23 +4,23 @@
 
 ![BYU Software Engineering Capstone: students, agentic workflow, and campus](images/software-engineering-capstone-cover.png)
 
-CS 480 and CS 481 are taught together as one capstone experience. Teams design and build a Level 3 agentic harness, then use that harness to build a demo project of their choice. The semester ends with a public capstone celebration and demos on **Tuesday, April 13**.
+CS 480 and CS 481 are taught together as one capstone experience. Teams design and build a Level 3 agentic harness, then use that harness to build a demo project of their choice. The semester ends with a public capstone celebration and demos.
 
-## Course links
+## Course information
 
 - [Syllabus](syllabus/syllabus.md) — course description, outcomes, expectations, and draft grading scheme
-- [Winter 2027 schedule](schedule/schedule-winter-2027.md) — meetings, reading, due dates, and checkpoints
-- [Assignment index](assignments/assignments.md) — all individual and team work
 - [Instructor information](teachers/teachers.md) — the teaching team
+
+## Schedule and preparation
+
+- [Winter 2027 schedule](schedule/schedule-winter-2027.md) — meetings, reading, due dates, and checkpoints
 - [Reading preparation](assignments/individual/reading-preparation.md)
-- [Individual project idea](assignments/individual/project-idea.md)
-- [Individual harness build](assignments/individual/initial-harness.md)
-- [Individual run analysis](assignments/individual/run-analysis.md)
-- [Team demo project plan](assignments/team/demo-project-plan.md)
-- [Team harness specifications](assignments/team/harness-iterations.md)
-- [Team demo project specifications](assignments/team/demo-project-iterations.md)
-- [Final capstone demo](assignments/team/final-capstone-demo.md)
-- [Optional Level 3 feature menu](assignments/team/optional-features.md)
+
+## Assignments
+
+- [Assignment index](assignments/assignments.md) — all individual and team work
+- **Individual assignments:** [Project idea](assignments/individual/project-idea.md), [initial harness](assignments/individual/initial-harness.md), [run analysis](assignments/individual/run-analysis.md), [contribution reflection](assignments/individual/contribution-reflection.md)
+- **Team project:** [Three-iteration plan](assignments/team/demo-project-plan.md), [harness iterations](assignments/team/harness-iterations.md), [demo project iterations](assignments/team/demo-project-iterations.md), [optional feature menu](assignments/team/optional-features.md), [final capstone demo](assignments/team/final-capstone-demo.md)
 
 ## The semester in one view
 

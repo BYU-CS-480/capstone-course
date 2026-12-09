@@ -6,7 +6,7 @@
 
 CS 480 and CS 481 are taught together as one six-credit capstone course. Students work in teams of three or four to design and build a Level 3 agentic harness, following the principles in *[Agentic Programming](https://agenticprogrammingbook.com/)*. Each team uses its harness to build a demo project selected by the team. Students demonstrate both the harness and the project at the capstone celebration near the end of the semester.
 
-The course combines individual work, which establishes each student's understanding of harness construction, with team work, where students integrate and harden a shared harness and use it on a real project.
+The course combines individual work, which establishes each student's understanding of harness construction, with team work, where students integrate and harden a shared harness and use it to build their demo project.
 
 ## Learning outcomes
 
@@ -23,7 +23,7 @@ By the end of the course, students should be able to:
 
 ## Course content and preparation
 
-The primary reading is *[Agentic Programming](https://agenticprogrammingbook.com/)*. The schedule identifies assigned chapters. Chapter 7 is not assigned; students are expected to have experience beyond basic “vibe coding.” Reading preparation is a small part of the course grade and supports discussion and applied work.
+The primary reading is from the book: *[Agentic Programming](https://agenticprogrammingbook.com/)*. The schedule identifies assigned chapters. Chapter 7 is not assigned; students are expected to have experience beyond basic “vibe coding.” Reading preparation is a small part of the course grade and supports discussion and applied work.
 
 The course website and assignment specifications are maintained in this GitHub repository. Canvas will be used only for grade reporting, assignment submission, and course announcements.
 
@@ -35,20 +35,20 @@ No in-class project demos are planned. Teams demonstrate progress through reposi
 
 ## Team and individual work
 
-Students complete an individual project idea and initial harness build before joining a team. Teams of three or four then select a demo project, write a three-iteration plan, build required harness capabilities, and use the harness on the project. Team submissions identify each member's contributions. Each student also submits an individual analysis and reflection.
+Students complete an individual project idea and initial harness build before joining a team. Teams of three or four then select a demo project, write a three-iteration plan, build required harness capabilities, and use the harness to build the demo project. Team submissions identify each member's contributions. Each student also submits an individual analysis and reflection.
 
 ### Required harness capabilities
 
 By the final harness milestone, every team harness must demonstrate:
 
+- Basic story workflow execution as illustrated here.
 - Restartability: a run can resume safely after the harness process stops, using persisted state and artifacts rather than starting over blindly.
 - A continuously available Inspector that evaluates completed work and creates actionable GitHub issue briefs. Findings do not directly modify project code.
 - Story isolation using a separate branch and Git worktree for each story run.
 - GitHub issue integration: the planner accepts a selected issue identifier from the command line and reads that issue as the brief.
 - A GitHub project board whose status reflects execution state, including Planned, In Progress, Verification, Retry, Escalated, and Ready for Review.
 - A human decision point: a person chooses an Inspector finding or an Assist Agent harness issue to turn into the next planned story.
-
-The scratch adjudicator and appeal workflow is optional. See the [optional feature menu](../assignments/team/optional-features.md) for other choices.
+- At least one additional harness feature from the [optional features menu](../assignments/team/optional-features.md).
 
 ## Grading
 

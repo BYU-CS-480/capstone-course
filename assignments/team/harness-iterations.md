@@ -2,12 +2,12 @@
 
 **Team size:** 3–4 students · **Total weight:** 26% across three milestones
 
-The harness is a tool for building and verifying the team's demo project. Each milestone should leave the team with a usable, tested system. Add the optional Level 3 features from the [feature menu](optional-features.md) only after the required workflow is demonstrable.
+The harness is a tool for building and verifying software and will be used to build the team's demo project. Each milestone should leave the team with a usable, tested system. Add the optional Level 3 features from the [feature menu](optional-features.md) only after the required workflow is demonstrable.
 
 ## Shared acceptance principles
 
 - A story is a structured brief with a goal, constraints, acceptance criteria, and verification requirements.
-- GitHub Issues are the source of briefs. A human chooses an issue and invokes the planner with an issue identifier, for example `l5-plan --issue 123`. The planner fetches the issue and creates a plan for human review.
+- GitHub Issues are the source of briefs. A human chooses an issue and invokes the planner with an issue identifier, for example `l5-plan 123`. The planner fetches the issue and creates a plan for human review.
 - The Inspector runs as part of the harness workflow and files its findings as GitHub issues. It does not alter code or start implementation. A person chooses an Inspector issue or a harness issue identified by the Assist Agent for a later planning run.
 - The project board reflects harness state. It is a view of execution state, not an independent workflow engine. At minimum, reflect Planned, In Progress, Verification, Retry, Escalated, and Ready for Review.
 - Each story executes in its own branch and Git worktree. The main checkout must remain isolated from story changes until a person reviews and integrates them.
@@ -25,7 +25,7 @@ Turn the team's individual prototypes into one shared harness that can take a Gi
 ### Required capabilities
 
 1. Team repository has a runnable harness, setup instructions, and a small example issue/brief.
-2. `l5-plan --issue <number>` reads the issue from the team's GitHub repository and produces a structured plan with file-change expectations and verification criteria.
+2. `l5-plan <number>` reads the specified issue from the team's GitHub repository and produces a structured plan with file-change expectations and verification criteria.
 3. A person reviews and approves the plan before execution.
 4. The coordinator runs a deterministic set of stages and preserves stage outputs as artifacts.
 5. A story runs on a dedicated branch and Git worktree. The run records the issue ID, branch, worktree, and resulting commit or diff.
@@ -102,7 +102,7 @@ Harden the required workflow, add one feature chosen from the [optional feature 
 ### Required capabilities
 
 1. Demonstrate the final required feature set: restartability, Inspector-to-issue flow, per-story branch/worktree isolation, GitHub issue planning, and project board execution-state reflection.
-2. Complete and document one optional feature chosen by the team. The adjudicator/appeal feature is optional and may be chosen here.
+2. Complete and document one optional feature chosen by the team.
 3. Select one grounded harness improvement from an Inspector issue or Assist Agent recommendation and implement it through the normal issue → plan approval → isolated run → verification workflow.
 4. Show end-to-end traceability and recovery behavior on a realistic story from the demo project.
 5. Resolve high-priority reliability issues, document limitations, and provide a reproducible setup and recovery procedure.

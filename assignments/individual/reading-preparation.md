@@ -21,7 +21,7 @@ Submit preparation notes on Canvas. Use your own words and identify the chapter 
 | 1 | 1–2 |
 | 2 | 3–5 |
 | 3 | 6 and 8–11 |
-| 4 | 13–14 |
+| 4 | 12–14 |
 | 5 | 15–16 |
 | 6 | 17 |
 | 7 | 18–19 |
@@ -30,12 +30,12 @@ Submit each note before the corresponding class meeting, as listed on the course
 
 ## Rubric (5%)
 
-Each reading block is worth 1%. The two lowest of the seven block scores are dropped.
+The seven reading blocks are weighted equally and together make up 5% of the course grade.
 
-| Per-block criterion | Points within block |
+| Per-note criterion | Share of note score |
 |---|---:|
-| Accurately explains a specific idea from the assigned reading | 0.4% |
-| Raises a useful question or identifies a meaningful uncertainty | 0.3% |
-| Connects the reading to harness or project work | 0.3% |
+| Accurately explains a specific idea from the assigned reading | 40% |
+| Raises a useful question or identifies a meaningful uncertainty | 30% |
+| Connects the reading to harness or project work | 30% |
 
 Each note is evaluated for thoughtful completion, not for agreeing with a particular interpretation.

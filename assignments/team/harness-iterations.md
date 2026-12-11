@@ -9,7 +9,7 @@ The harness is a tool for building and verifying software and will be used to bu
 - A story is a structured brief with a goal, constraints, acceptance criteria, and verification requirements.
 - GitHub Issues are the source of briefs. A human chooses an issue and invokes the planner with an issue identifier, for example `l5-plan 123`. The planner fetches the issue and creates a plan for human review.
 - The Inspector runs as part of the harness workflow and files its findings as GitHub issues. It does not alter code or start implementation. A person chooses an Inspector issue or a harness issue identified by the Assist Agent for a later planning run.
-- The project board reflects harness state. It is a view of execution state, not an independent workflow engine. At minimum, reflect Planned, In Progress, Verification, Retry, Escalated, and Ready for Review.
+- The project board reflects harness state. It is a view of execution state, not an independent workflow engine. At minimum, reflect Planning, Planned, In Progress, Ready for Review, and Escalated. A story stays In Progress during verification and retries.
 - Each story executes in its own branch and Git worktree. The main checkout must remain isolated from story changes until a person reviews and integrates them.
 - Runs retain enough structured state, logs, and artifacts to understand what happened and to resume safely where specified.
 - Tests and verification evidence must support completion claims. A green test run alone is not proof that all acceptance criteria are met.
@@ -30,17 +30,19 @@ Turn the team's individual prototypes into one shared harness that can take a Gi
 4. The coordinator runs a deterministic set of stages and preserves stage outputs as artifacts.
 5. A story runs on a dedicated branch and Git worktree. The run records the issue ID, branch, worktree, and resulting commit or diff.
 6. Tests and an independent verifier assess the result; failed verification follows a bounded retry or escalates with evidence.
-7. GitHub project status is updated to reflect the run states: Planned → In Progress → Verification, with Retry or Escalated when relevant, and Ready for Review after successful verification.
+7. GitHub project status is updated to reflect the run states: Planning → Planned → In Progress, then Ready for Review after successful verification or Escalated when the harness cannot complete the story.
 8. A human reviews the result before merge or integration. The harness must not merge unreviewed code.
 
 ### Deliverables
 
-- Repository and pinned milestone commit/tag.
-- A short architecture and runbook document.
-- One end-to-end issue-to-result execution log and its plan, stage artifacts, test output, verification result, and completion report.
-- Evidence that the project board followed the run state.
-- Test output for successful execution and at least one failure/retry or escalation path.
-- A brief team contribution note identifying owners and reviewers.
+Linked items are described in the [deliverables guide](harness-deliverables.md).
+
+- Repository and pinned [milestone commit/tag](harness-deliverables.md#milestone-commit-or-tag).
+- A short [architecture and runbook document](harness-deliverables.md#architecture-and-runbook-document).
+- One end-to-end [story execution package](harness-deliverables.md#story-execution-package): the issue-to-result execution log and its plan, stage artifacts, test output, verification result, and completion report.
+- [Evidence that the project board followed the run state](harness-deliverables.md#board-evidence).
+- Test output for successful execution and at least one [failure/retry or escalation path](harness-deliverables.md#failure-path-output).
+- A brief [team contribution note](harness-deliverables.md#team-contribution-note) identifying owners and reviewers.
 
 ### Rubric (10%)
 
@@ -68,17 +70,19 @@ Make runs restartable and add the Inspector-to-issue feedback loop. The Inspecto
 3. Run the Inspector after a completed or otherwise configured review point. It examines the project and available run evidence against explicit criteria.
 4. Convert each actionable Inspector finding into a GitHub issue brief with a concise title/body, evidence, scope, and acceptance criteria. Avoid duplicate issues where practical by using a stable finding identity or an equivalent deduplication method.
 5. Inspector findings do not cause implementation, planning, or code changes. A human chooses which issue to run later by passing its issue ID to the planner.
-6. Board status stays synchronized through resume, verification, retry, escalation, and ready-for-review transitions.
+6. Board status stays synchronized as runs are planned, executed, resumed, escalated, and made ready for review.
 7. Keep a trace from source issue → run → branch/worktree → verification → Inspector findings/issues.
 
 ### Deliverables
 
-- Repository and milestone commit/tag.
-- A restart demonstration with before-stop and after-resume logs and persisted state.
-- Inspector report and the GitHub issues created from its findings.
+Linked items are described in the [deliverables guide](harness-deliverables.md).
+
+- Repository and [milestone commit/tag](harness-deliverables.md#milestone-commit-or-tag).
+- A [restart demonstration](harness-deliverables.md#restart-demonstration) with before-stop and after-resume logs and persisted state.
+- [Inspector report](harness-deliverables.md#inspector-report) and the GitHub issues created from its findings.
 - A demonstration where a person selects one Inspector issue and plans it with the CLI.
 - Tests for restart, issue creation, and board state transitions, including failure handling.
-- Updated runbook and an iteration retrospective with remaining risks.
+- Updated [runbook](harness-deliverables.md#architecture-and-runbook-document) and an [iteration retrospective](harness-deliverables.md#iteration-retrospective) with remaining risks.
 
 ### Rubric (10%)
 
@@ -105,16 +109,18 @@ Harden the required workflow, add one feature chosen from the [optional feature 
 2. Complete and document one optional feature chosen by the team.
 3. Select one grounded harness improvement from an Inspector issue or Assist Agent recommendation and implement it through the normal issue → plan approval → isolated run → verification workflow.
 4. Show end-to-end traceability and recovery behavior on a realistic story from the demo project.
-5. Resolve high-priority reliability issues, document limitations, and provide a reproducible setup and recovery procedure.
+5. Resolve high-priority reliability issues, document limitations, and provide a reproducible [setup and recovery procedure](harness-deliverables.md#architecture-and-runbook-document).
 
 ### Deliverables
 
-- Final harness repository state and release tag/commit.
-- Acceptance evidence for every required capability and the selected optional feature.
+Linked items are described in the [deliverables guide](harness-deliverables.md).
+
+- Final harness repository state and [release tag/commit](harness-deliverables.md#milestone-commit-or-tag).
+- [Acceptance evidence](harness-deliverables.md#acceptance-evidence) for every required capability and the selected optional feature.
 - Link to the Inspector/Assist-suggested issue and the implemented improvement story.
-- Final tests, a restart/recovery run, and a representative story execution package.
-- Short architecture/runbook updates and known limitations.
-- Team contribution note.
+- Final tests, a [restart/recovery run](harness-deliverables.md#restart-demonstration), and a representative [story execution package](harness-deliverables.md#story-execution-package).
+- Short [architecture/runbook](harness-deliverables.md#architecture-and-runbook-document) updates and known limitations.
+- [Team contribution note](harness-deliverables.md#team-contribution-note).
 
 ### Rubric (6%)
 

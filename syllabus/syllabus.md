@@ -46,7 +46,7 @@ By the final harness milestone, every team harness must demonstrate:
 - A continuously available Inspector that evaluates completed work and creates actionable GitHub issue briefs. Findings do not directly modify project code.
 - Story isolation using a separate branch and Git worktree for each story run.
 - GitHub issue integration: the planner accepts a selected issue identifier from the command line and reads that issue as the brief.
-- A GitHub project board whose status reflects execution state, including Planned, In Progress, Verification, Retry, Escalated, and Ready for Review.
+- A GitHub project board whose status reflects execution state, including Planning, Planned, In Progress, Ready for Review, and Escalated.
 - A human decision point: a person chooses an Inspector finding or an Assist Agent harness issue to turn into the next planned story.
 - At least one additional harness feature from the [optional features menu](../assignments/team/optional-features.md).
 

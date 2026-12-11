@@ -56,6 +56,12 @@ By the final harness milestone, every team harness must demonstrate:
 
 From *Agentic Programming*, Chapter 17.
 
+## AI usage
+
+This course uses the [BYU Computer Science AI usage levels](https://cs.byu.edu/department/ai-policy). The default level is **level 4, Full Use: "AI builds it. You specify and verify it."** It applies to all course work unless an assignment's instructions set a different level.
+
+No programming is to be done manually in this course. AI writes the code; your job is to specify, review, and verify it.
+
 ## Grading
 
 Percentages are course-grade points. Team assignment scores are shared unless an assignment specifies an individual adjustment.

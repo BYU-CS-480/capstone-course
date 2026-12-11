@@ -41,7 +41,7 @@ Students complete an individual project idea and initial harness build before jo
 
 By the final harness milestone, every team harness must demonstrate:
 
-- Basic story workflow execution as illustrated here.
+- Basic story workflow execution, as shown in the [story workflow diagram](#story-workflow).
 - Restartability: a run can resume safely after the harness process stops, using persisted state and artifacts rather than starting over blindly.
 - A continuously available Inspector that evaluates completed work and creates actionable GitHub issue briefs. Findings do not directly modify project code.
 - Story isolation using a separate branch and Git worktree for each story run.
@@ -50,26 +50,32 @@ By the final harness milestone, every team harness must demonstrate:
 - A human decision point: a person chooses an Inspector finding or an Assist Agent harness issue to turn into the next planned story.
 - At least one additional harness feature from the [optional features menu](../assignments/team/optional-features.md).
 
+#### Story workflow
+
+![An approved story plan moves through implementation, testing, documentation, and verification. A failed verification retries implementation if allowed. The story ends as completed or escalated.](../images/story-workflow.png)
+
+From *Agentic Programming*, Chapter 17.
+
 ## Grading
 
 Percentages are course-grade points. Team assignment scores are shared unless an assignment specifies an individual adjustment.
 
 | Category / assignment | Weight |
 |---|---:|
-| Reading preparation | 5% |
-| Individual project idea and team preference ranking | 2% |
-| Individual initial harness build | 12% |
-| Individual run analysis | 6% |
-| Team demo project plan | 5% |
-| Team Harness Iteration 1 | 10% |
-| Team Demo Project Iteration 1 | 7% |
-| Team Harness Iteration 2 | 10% |
-| Team Demo Project Iteration 2 | 7% |
-| Team Harness Iteration 3 | 6% |
-| Team Demo Project Iteration 3 | 5% |
-| Individual contribution record and reflection | 10% |
-| Final demo materials and video | 5% |
-| Capstone celebration demo | 10% |
+| [Reading preparation](../assignments/individual/reading-preparation.md) | 5% |
+| [Individual project idea and team preference ranking](../assignments/individual/project-idea.md) | 2% |
+| [Individual initial harness build](../assignments/individual/initial-harness.md) | 12% |
+| [Individual run analysis](../assignments/individual/run-analysis.md) | 6% |
+| [Team demo project plan](../assignments/team/demo-project-plan.md) | 5% |
+| [Team Harness Iteration 1](../assignments/team/harness-iterations.md#harness-iteration-1-github-backed-story-execution) | 10% |
+| [Team Demo Project Iteration 1](../assignments/team/demo-project-iterations.md#iteration-1-thin-working-slice) | 7% |
+| [Team Harness Iteration 2](../assignments/team/harness-iterations.md#harness-iteration-2-restartability-and-inspector) | 10% |
+| [Team Demo Project Iteration 2](../assignments/team/demo-project-iterations.md#iteration-2-core-user-value) | 7% |
+| [Team Harness Iteration 3](../assignments/team/harness-iterations.md#harness-iteration-3-hardening-and-team-selected-improvement) | 6% |
+| [Team Demo Project Iteration 3](../assignments/team/demo-project-iterations.md#iteration-3-completion-and-release-candidate) | 5% |
+| [Individual contribution record and reflection](../assignments/individual/contribution-reflection.md) | 10% |
+| [Final demo materials and video](../assignments/team/final-capstone-demo.md#final-materials) | 5% |
+| [Capstone celebration demo](../assignments/team/final-capstone-demo.md#live-capstone-celebration-demo) | 10% |
 | **Total** | **100%** |
 
 Detailed rubrics are in the [assignment specifications](../assignments/assignments.md).

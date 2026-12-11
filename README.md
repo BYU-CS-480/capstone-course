@@ -31,5 +31,3 @@ CS 480 and CS 481 are taught together as one capstone experience. Teams design a
   - [Optional feature menu](assignments/team/optional-features.md)
   - [Final capstone demo](assignments/team/final-capstone-demo.md)
 
-The course uses GitHub Issues as the brief tracker. The harness planner reads a selected issue from the command line. Inspector findings are filed as issues automatically, but never trigger code changes without a person choosing a finding to plan. A project board mirrors the harness execution state.
-

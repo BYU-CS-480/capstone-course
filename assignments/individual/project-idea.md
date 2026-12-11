@@ -8,7 +8,9 @@ Propose a demo project that a small team can build during the course using an ag
 
 ## Part A — One-page project idea
 
-Submit about one page that explains:
+Give your idea a short, descriptive title. Classmates will use it to identify your idea when they rank their preferences in Part B.
+
+Then submit about one page that explains:
 
 1. The problem, opportunity, or experience the project addresses.
 2. Who would use it and what they would be able to do.
@@ -21,7 +23,7 @@ Keep the proposal understandable to classmates outside your specialty. Do not sp
 
 ## Part B — Project preferences
 
-After reviewing the shared project ideas, submit a ranked list of **seven** ideas you would be willing to work on. Rank your own proposal if you remain interested in it. The instructors use the submitted preferences and overall team balance to form teams.
+After reviewing the shared project ideas, submit a ranked list, by title, of **seven** ideas you would be willing to work on. Rank your own proposal if you remain interested in it. The instructors use the submitted preferences and overall team balance to form teams.
 
 ## Submission
 
@@ -34,4 +36,4 @@ Submit the idea and preference ranking on Canvas. The team may refine its propos
 | Problem, user, and intended value are clear | 0.5% |
 | Scope is feasible for a course demo and includes a plausible three-increment shape | 0.5% |
 | Risks and fit for harness-driven development are considered | 0.5% |
-| Seven ranked preferences are submitted on time and thoughtfully | 0.5% |
+| Seven ranked preferences are submitted thoughtfully and on time | 0.5% |

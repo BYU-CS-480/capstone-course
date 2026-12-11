@@ -73,3 +73,11 @@ Percentages are course-grade points. Team assignment scores are shared unless an
 | **Total** | **100%** |
 
 Detailed rubrics are in the [assignment specifications](../assignments/assignments.md).
+
+## Late policy
+
+10% penalty per school day late. Late penalties are capped at 50%, meaning that you will never receive more than a 50% late penalty, even if you submit something more than 5 days late.
+
+Late penalties may be waived if extenuating circumstances exist. If you feel that this is your situation, please talk to your instructor. However, please note that "I had to do assignments for my other classes" and "I had to work extra hours at my job" are not considered extenuating circumstances. Extenuating circumstances are unusual things you could not have planned for.
+
+Assignments may not be submitted for credit after the last day of classes for the semester.

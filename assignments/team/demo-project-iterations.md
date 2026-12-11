@@ -45,7 +45,7 @@ Deliver the core workflow that makes the project useful to its intended user. In
 - The primary user journey or central capability.
 - At least one representative story executed through the harness, from GitHub issue to reviewed result.
 - Tests for normal behavior and important edge cases.
-- A usable project state that teammates can run and inspect.
+- The iteration's work is merged, and any teammate can set up and run the project from the main branch.
 - A short review of project and harness limitations that should shape the final iteration.
 
 ### Deliverables

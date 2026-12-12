@@ -2,7 +2,7 @@
 
 **Weight:** 6% · **AI usage:** level 3, Partner
 
-This assignment uses a **lower** AI usage level than the course default of level 4, Full Use. At [level 3, Partner](https://cs.byu.edu/department/ai-policy), you and AI write the analysis together: "You build it together. You understand all of it." Do not have AI write the analysis for you, and do not submit anything you cannot explain.
+> **Lower AI usage level.** This assignment uses a lower AI usage level than the course default of level 4, Full Use. At [level 3, Partner](https://cs.byu.edu/department/ai-policy), you and AI write the analysis together: "You build it together. You understand all of it." AI may draft parts of the analysis, but you must review everything it writes and be able to explain anything you submit.
 
 ## Purpose
 

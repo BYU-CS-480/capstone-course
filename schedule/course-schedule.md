@@ -1,6 +1,6 @@
 # CS 480/481 Schedule — Winter 2027
 
-Regular class days are Monday, Wednesday, and Friday, but class is not held on every class day. Refer to the schedule below to see when class meets and when work is due. When class is not held, the instructors will hold office hours during class time, except on holidays and during spring break. No in-class project demos are planned. Teams submit working artifacts and run evidence at checkpoints.
+Regular class days are Monday, Wednesday, and Friday, but class is not held on every class day. Refer to the schedule below to see when class meets and when work is due. When class is not held, the instructors will hold office hours during class time, except on holidays. No in-class project demos are planned. Teams submit working artifacts and run evidence at checkpoints.
 
 ## Class days, readings, and deadlines
 
@@ -20,7 +20,7 @@ Regular class days are Monday, Wednesday, and Friday, but class is not held on e
 | Fri, Feb 12 | **Class 8:** Hardening and scaling the harness | Read chapters 18–19 (about 40 pages). [Reading preparation note](../assignments/individual/reading-preparation.md) for chapters 18–19 due before class. **[Harness Iteration 1](../assignments/team/harness-iterations.md#harness-iteration-1-github-backed-story-execution) and [Demo Project Iteration 1](../assignments/team/demo-project-iterations.md#iteration-1-thin-working-slice) due.** |
 | Mon, Feb 15 | **Holiday — No Class** | Presidents' Day. |
 | Wed, Mar 10 | **No Class** | **[Harness Iteration 2](../assignments/team/harness-iterations.md#harness-iteration-2-restartability-and-inspector) and [Demo Project Iteration 2](../assignments/team/demo-project-iterations.md#iteration-2-core-user-value) due.** Include restartability and Inspector-to-issue evidence. |
-| Fri, Mar 19 | **Spring Break — No Class** | — |
+| Fri, Mar 26 | **Holiday — No Class** | Good Friday. |
 | Wed, Mar 31 | **No Class** | **[Harness Iteration 3](../assignments/team/harness-iterations.md#harness-iteration-3-hardening-and-team-selected-improvement) and [Demo Project Iteration 3](../assignments/team/demo-project-iterations.md#iteration-3-completion-and-release-candidate) due.** |
 | Mon, Apr 12 | **No Class** | **[Individual contribution reflection](../assignments/individual/contribution-reflection.md) and [demo video, final report, and demo setup checklist](../assignments/team/final-capstone-demo.md#final-materials) due.** |
 | Tue, Apr 13 | **Capstone celebration and demo day** | **[Final live demos](../assignments/team/final-capstone-demo.md#live-capstone-celebration-demo).** |

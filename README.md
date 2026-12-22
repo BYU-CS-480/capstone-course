@@ -16,6 +16,10 @@ CS 480 and CS 481 are taught together as one capstone experience. Teams design a
 - [Course schedule](schedule/course-schedule.md) — meetings, reading, due dates, and checkpoints
 - [Reading preparation](assignments/individual/reading-preparation.md)
 
+## Lecture materials
+
+- [Lecture slides and materials](lectures/lectures.md) — slides for every class meeting
+
 ## Assignments
 
 - [Assignment index](assignments/assignments.md) — all individual and team work

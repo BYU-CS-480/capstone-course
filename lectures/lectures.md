@@ -5,7 +5,7 @@ Slides and other materials for each class meeting. Slides open in your browser; 
 | Date | Class | Materials |
 |---|---|---|
 | Wed, Jan 6 | **Class 1:** Course overview; Agentic Programming principles; demo project possibilities | [Course overview](https://claude.ai/artifact/WQdCtfbdJqVz8LQetKLtr8) · [From prompts to harnesses](https://claude.ai/artifact/Nfb9CN9Cb1eBacARqqe8eX) |
-| Fri, Jan 8 | **Class 2:** How AI fails; disciplined agentic programming | — |
+| Fri, Jan 8 | **Class 2:** How AI fails; disciplined agentic programming | [How AI fails](https://claude.ai/artifact/4B15r5zDEDfPPp1itEu7aV) |
 | Mon, Jan 11 | **Class 3:** Tools and the AI Fluency Ladder | — |
 | Wed, Jan 13 | **Class 4:** Harness architecture | — |
 | Fri, Jan 15 | **Class 5:** Verification, reliability, prompting, and prompt execution | — |

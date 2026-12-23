@@ -4,6 +4,7 @@ CS 480 and CS 481 are taught together as one combined course. The instructors co
 
 ## Dr. Jonathan Sillito
 ![Dr. Jonathan Sillito](jonathan-sillito.jpg)
+
 |       |      |
 |:------|:-----|
 | Email | sillito@cs.byu.edu |
@@ -13,6 +14,7 @@ CS 480 and CS 481 are taught together as one combined course. The instructors co
 
 ## Dr. Jerod Wilkerson
 ![Dr. Jerod Wilkerson](jerod-wilkerson.jpg)
+
 |       |      |
 |:------|:-----|
 | Email | jwilkerson@cs.byu.edu |

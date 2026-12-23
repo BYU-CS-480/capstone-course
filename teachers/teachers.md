@@ -23,6 +23,7 @@ CS 480 and CS 481 are taught together as one combined course. The instructors co
 | Office Hours | By Appointment |
 
 ## Brad Baird
+
 |       |      |
 |:------|:-----|
 | Email | bbaird@cs.byu.edu |
